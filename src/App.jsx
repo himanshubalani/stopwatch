@@ -253,7 +253,7 @@ export default function DelphiTime() {
         </div>
       </main>
       {/* Controls - 50% */}
-      <aside className="order-2 lg:order-1 w-full lg:w-1/2 flex flex-col bg-[#FDFCFB] z-20 justify-between min-h-[50vh]">
+      <aside className="order-2 lg:order-1 w-full lg:w-1/2 flex flex-col bg-[#FDFCFB] z-20 min-h-[50vh]">
         {/* Brand, Tab switcher, Timer inputs (unchanged) */}
         <div className="px-6 py-6 border-b border-[#E5E4E3] hidden lg:block">
           <div className="flex items-center gap-2"></div>
