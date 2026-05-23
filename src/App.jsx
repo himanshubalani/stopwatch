@@ -206,7 +206,7 @@ export default function DelphiTime() {
       {/* ── MAIN AREA (Top on mobile, Right on Desktop) ── */}
       <main className="order-1 lg:order-2 flex-1 flex flex-col bg-[#FDFCFB] lg:w-1/2 w-full justify-center items-center">
         <div className="flex flex-col items-center justify-center p-4 sm:p-6 lg:p-8 w-full">
-          <div className="w-full max-w-[180px] sm:max-w-[220px] lg:max-w-[360px] aspect-square relative mx-auto my-4">
+          <div className="w-full max-w-[280px] sm:max-w-[320px] lg:max-w-[360px] aspect-square relative mx-auto my-4">
             <TickMarks />
             <ProgressRing
               progress={activeTab === 'stopwatch' ? swProgress : timerProgress}
