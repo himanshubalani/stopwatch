@@ -1,16 +1,56 @@
-# React + Vite
+# Stopwatch and Timer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A professional, simple and responsive stopwatch and timer application built with React and Tailwind CSS.
 
-Currently, two official plugins are available:
+**Live Demo**: [https://www.himanshubalani.com/stopwatch/](https://www.himanshubalani.com/stopwatch/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* **Stopwatch**: Accurately tracks time with millisecond precision. Includes a lap recording feature that automatically calculates splits and identifies the best and worst lap times.
+* **Timer**: Custom input fields for hours, minutes, and seconds. Features a fluid, SVG-based progress ring that visually tracks the remaining duration.
+* **Responsive Layout**: Adapts seamlessly to both desktop and mobile environments. The interface stacks intelligently for easy thumb access on mobile devices.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technology Stack
 
-## Expanding the ESLint configuration
+* React (via Vite)
+* Tailwind CSS
+* Plain JavaScript (JSX)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Local Setup
+
+To run this project locally on your machine, follow these steps:
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/himanshubalani/stopwatch.git
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd stopwatch
+   ```
+
+3. Install the dependencies:
+   ```bash
+   pnpm install
+   ```
+
+4. Start the local development server:
+   ```bash
+   pnpm run dev
+   ```
+## Deployment
+
+This project is configured to deploy directly to GitHub Pages using the `gh-pages` package. 
+
+To deploy a new version to the live site, run the following command in your terminal:
+
+```bash
+npm run deploy
+```
+
+## Author
+
+Designed and developed by [Himanshu Balani](https://www.himanshubalani.com). 
+
+Created as part of the Web Dev Cohort 2026.
